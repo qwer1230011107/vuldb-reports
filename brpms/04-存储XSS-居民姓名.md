@@ -2,7 +2,7 @@
 
 ## Author
 
-- (submitter name pending user confirmation — will be filled from vuldb.txt account at submission time)
+- dalao
 
 ## Vendor and Software Links
 
